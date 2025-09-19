@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application – Interests</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Step 3: Interests, Goals & Aims</h2>
+
+    <!-- ✅ صرف ایک ہی form رکھی -->
+    <form action="success.html" method="get" enctype="multipart/form-data">
+
+      <label>Your Interests</label>
+      <textarea name="interests" rows="3"></textarea>
+
+      <label>Your Goals</label>
+      <textarea name="goals" rows="3"></textarea>
+
+      <label>Your Aim</label>
+      <textarea name="aim" rows="3"></textarea>
+
+      <label>Skills</label>
+      <textarea name="skills" rows="3"></textarea>
+
+      <label>Preferred Position</label>
+      <select name="position" required>
+        <option value="">--Select--</option>
+        <option>Web Developer</option>
+        <option>Designer</option>
+        <option>Content Creator</option>
+        <option>Other</option>
+      </select>
+
+      <label>Attach Resume</label>
+      <input type="file" name="supportfile" required 
+             accept=".pdf,.jpg,.jpeg,.png"
+             title="Please upload your file. Accepted formats: PDF, JPG, JPEG, PNG.">
+
+      <button type="submit">Submit </button>
+
+    </form>
+  </div>
+</body>
+</html>

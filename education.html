@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application – Education</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+  <div class="form-container">
+    <h2> Educational Qualification</h2>
+    <form action="interests.html" method="get">
+    <form action="#" method="post" enctype="multipart/form-data">
+
+      
+
+      <label>School Name</label>
+      <input type="text" name="institute" required>
+
+      <label>Passing Year</label>
+      <input type="number" name="passyear" min="2000" max="2025" required>
+
+      <label>Matric subject</label>
+      <select name="degree" required>
+        <option value="">--Select Subject--</option>
+        <option>Science (Biology)</option>
+        <option>Science (Computer/ICS base)</option>
+        <option>Arts / Humanities</option>
+        <option>Commerce</option>
+        
+      </select>
+
+
+
+      <label>Collage Name</label>
+      <input type="text" name="institute" required>
+
+      <label>Passing Year</label>
+      <input type="number" name="passyear" min="2000" max="2025" required>
+
+      <label>Intermediate subject</label>
+      <select name="degree" required>
+        <option value="">--Select Subject--</option>
+        <option>ICS</option>
+        <option>I.Com</option>
+        <option>FSc Pre-Engineering</option>
+        <option>FSc Pre-Medical</option>
+        <option>FSc General Science</option>
+        
+      </select>
+
+      <label>University Name</label>
+      <input type="text" name="institute" required>
+
+      <label>Passing Year</label>
+      <input type="number" name="passyear" min="2000" max="2025" required>
+
+      <label>Bachelor Programs</label>
+      <select name="degree" required>
+        <option value="">--Select Subject--</option>
+        <option>BS Computer Science</option>
+        <option>BS Software Engineering</option>
+        <option>BS Information Technology</option>
+        <option>BS Cyber Security</option>
+        
+      </select>
+
+
+
+      <label>Upload Transcript</label>
+      <input type="file" name="transcript"
+      multiple required ="files/*"
+            accept=".pdf,.jpg,.jpeg,.png" 
+             title="Please upload your file. Accepted formats: PDF, JPG, JPEG, PNG.">
+            
+            
+
+
+      <button type="submit">Next ➡</button>
+    </form>
+  </div>
+</body>
+</html>
